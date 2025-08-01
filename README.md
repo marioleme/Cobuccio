@@ -8,13 +8,15 @@
 
 ## 📋 Sobre o Projeto
 
-Este projeto é uma implementação completa do **desafio Front-end** especificado no PDF, utilizando exatamente as tecnologias solicitadas:
+Este projeto é uma implementação completa do carteira financeira com nextjs:
 
 - ✅ **Next.js** - Framework React para frontend e API
 - ✅ **TypeScript** - Tipagem estática para maior segurança
 - ✅ **Server Actions** - Funcionalidades server-side do Next.js
 - ✅ **Tailwind CSS** - Estilização utilitária
 - ✅ **App Router** - Sistema de roteamento moderno do Next.js
+
+## link [carteira-financeira-nextjs](https://carteira-financeira-nextjs.weboliveira.top/)
 
 ## 🚀 Funcionalidades Implementadas
 
@@ -79,7 +81,7 @@ Este projeto é uma implementação completa do **desafio Front-end** especifica
 
 ## 🌟 **Diferenciais Implementados**
 
-Conforme critérios de avaliação do PDF:
+Conforme critérios de avaliação:
 
 ### **✅ Requisitos Atendidos**
 - [x] **Next.js** - Framework principal

@@ -28,7 +28,7 @@
 
 - ✅ **Depósitos**
   - Realizar depósito com sucesso
-  - Tratar depósito com saldo negativo (conforme especificação PDF)
+  - Tratar depósito com saldo negativo 
   - Falhar depósito para usuário sem conta
 
 - ✅ **Transferências (Funcionalidade Principal)**

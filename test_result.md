@@ -102,7 +102,7 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-user_problem_statement: "Criação de uma aplicação de carteira financeira (frontend apenas) baseada no PDF 'desafio Front-end.pdf' com funcionalidades de cadastro, autenticação, depósito, transferência e reversão de operações usando dados salvos em JSON/localStorage."
+user_problem_statement: "Criação de uma aplicação de carteira financeira com funcionalidades de cadastro, autenticação, depósito, transferência e reversão de operações usando dados salvos em JSON/localStorage."
 
 frontend:
   - task: "Sistema de Autenticação (Login/Cadastro)"
@@ -160,7 +160,7 @@ frontend:
     status_history:
         - working: "NA"
           agent: "main"
-          comment: "Implementado formulário de depósito com validação de valor, tratamento de saldo negativo conforme especificado no PDF"
+          comment: "Implementado formulário de depósito com validação de valor, tratamento de saldo negativo conforme especificado"
         - working: true
           agent: "testing"
           comment: "Testado completamente: Depósitos funcionando perfeitamente. Validações de valor funcionando (valores negativos/zero). Saldo sendo atualizado corretamente após depósito. Tratamento de saldo negativo implementado conforme especificação."
@@ -224,7 +224,7 @@ test_plan:
 
 agent_communication:
     - agent: "main"
-      message: "Implementada aplicação completa de carteira financeira conforme especificações do PDF. Todas as funcionalidades foram desenvolvidas: cadastro/login, depósito (com tratamento de saldo negativo), transferência (com verificação de saldo), histórico e reversão de operações. Pronto para testes funcionais."
+      message: "Implementada aplicação completa de carteira financeira. Todas as funcionalidades foram desenvolvidas: cadastro/login, depósito (com tratamento de saldo negativo), transferência (com verificação de saldo), histórico e reversão de operações. Pronto para testes funcionais."
     - agent: "testing"
       message: "TESTES COMPLETOS REALIZADOS COM SUCESSO! Aplicação de carteira financeira totalmente funcional. Todos os cenários principais testados: 1) Cadastro com validações funcionando, 2) Login com tratamento de erros, 3) Dashboard com navegação entre abas, 4) Depósitos com atualização de saldo, 5) Transferências com todas validações, 6) Histórico com filtros, 7) Reversão de transações, 8) Logout e proteção de rotas. Aplicação atende completamente aos requisitos solicitados. Dados persistem corretamente no localStorage. Interface intuitiva e responsiva. APROVADO PARA PRODUÇÃO."
     - agent: "testing"
